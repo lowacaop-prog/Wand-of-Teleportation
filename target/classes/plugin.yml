@@ -1,0 +1,18 @@
+name: WandOfTeleportation
+version: 1.0.0
+main: dev.wot.plugin.WOTPlugin
+api-version: 1.20
+author: WOTDev
+description: Wand of Teleportation with charge-based teleportation
+commands:
+  wot:
+    description: Give yourself the Wand of Teleportation
+    usage: /wot
+    permission: wot.give
+permissions:
+  wot.give:
+    description: Allows giving the Wand of Teleportation
+    default: op
+  wot.use:
+    description: Allows using the Wand of Teleportation
+    default: true
